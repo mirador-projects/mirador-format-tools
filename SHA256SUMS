@@ -1,0 +1,6 @@
+9f43bd8b62b391b3025a614c6e2271b685b2ed2769b036551c7c365a3947a357  linux/arm64/format-tools-linux-arm64.tar.xz
+429d54534af677fa80a6c759e9a24afb16dde727e989cc255066c77d6cccdc24  linux/x64/format-tools-linux-x64.tar.xz
+87f96c367bdf63f7c99af12b92e7172a3cfdc349c4d54e94ca0e28e5932e2289  macos/arm64/format-tools-macos-arm64.tar.xz
+63c7243d522d2dfb444f05de2a608f74215abcebe06ca7a318ad35db6ba03387  macos/x64/format-tools-macos-x64.tar.xz
+62a1c67aa84b7d3d301305c774b7c47d263f7998cd146d89cc2be0daecdb32ec  windows/arm64/format-tools-windows-arm64.zip
+a86beef6fe3d0b5a7f1169c7d2911d23f074fd43faed9ad2f6d8d286cab2c407  windows/x64/format-tools-windows-x64.zip
